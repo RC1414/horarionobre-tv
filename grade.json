@@ -1,0 +1,132 @@
+{
+ "versao": "v11",
+ "vinheta_segundos": 10,
+ "inicio": null,
+ "programas": [
+  {
+   "tipo": "HN Notícias",
+   "titulo": "Tomate sobe 38,9% em um mês, mas a inflação desacelera",
+   "segundos": 248
+  },
+  {
+   "tipo": "Documentário",
+   "titulo": "De onde vem a água da sua torneira? 6 perguntas, 6 respostas",
+   "segundos": 425
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "Televisão",
+   "segundos": 415
+  },
+  {
+   "tipo": "Almanaque Nobre",
+   "titulo": "O primeiro jogo entre seleções acabou 0 a 0",
+   "segundos": 516
+  },
+  {
+   "tipo": "Janela Nobre",
+   "titulo": "Amazônia",
+   "segundos": 1049
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "Pix",
+   "segundos": 491
+  },
+  {
+   "tipo": "Documentário",
+   "titulo": "O café, de trás para a frente: da sua xícara até 1727",
+   "segundos": 300
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "O real",
+   "segundos": 560
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "Internet",
+   "segundos": 544
+  },
+  {
+   "tipo": "Janela Nobre",
+   "titulo": "Recife",
+   "segundos": 988
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "A história do rádio no Brasil: de 80 aparelhos em 1922 ao podcast",
+   "segundos": 532
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "Como a luz chega à sua casa: o caminho da energia, do rio à tomada",
+   "segundos": 591
+  },
+  {
+   "tipo": "Placar Nobre",
+   "titulo": "A Copa do Mundo em 10 números: do 7 a 1 aos 5 títulos do Brasil",
+   "segundos": 585
+  },
+  {
+   "tipo": "Placar Nobre",
+   "titulo": "A Fórmula 1 em 8 números: do 0,01 segundo aos 372 km/h",
+   "segundos": 490
+  },
+  {
+   "tipo": "Arquivo Nobre",
+   "titulo": "3 mentiras que a TV brasileira levou ao ar: PCC, ET Bilu e Grávida de Taubaté",
+   "segundos": 335
+  },
+  {
+   "tipo": "Arquivo Nobre",
+   "titulo": "“Que deselegante”, microfone aberto e “bom dia, fralda”: 3 frases ao vivo",
+   "segundos": 290
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "Do orelhão ao smartphone: quando telefone era patrimônio no Brasil",
+   "segundos": 569
+  },
+  {
+   "tipo": "Série Horário Nobre",
+   "titulo": "Do vinil ao streaming: como o Brasil mudou o jeito de ouvir música",
+   "segundos": 549
+  },
+  {
+   "tipo": "Almanaque Nobre",
+   "titulo": "A foto da Terra inteira foi feita a caminho da Lua",
+   "segundos": 475
+  },
+  {
+   "tipo": "Documentário",
+   "titulo": "Do bonde ao metrô: 115 anos de transporte no Brasil em 8 paradas",
+   "segundos": 311
+  },
+  {
+   "tipo": "Documentário",
+   "titulo": "Do armazém ao delivery: a história das compras no Brasil, contada ao contrário",
+   "segundos": 326
+  },
+  {
+   "tipo": "Esporte em números",
+   "titulo": "Interlagos em 8 números: a história da pista mais dramática da Fórmula 1",
+   "segundos": 226
+  },
+  {
+   "tipo": "Esporte em números",
+   "titulo": "O pit stop de 1,80 segundo: como 20 pessoas trocam 4 rodas na Fórmula 1",
+   "segundos": 166
+  },
+  {
+   "tipo": "Esporte em números",
+   "titulo": "As Olimpíadas em 10 números, do menor ao maior",
+   "segundos": 188
+  },
+  {
+   "tipo": "Esporte em números",
+   "titulo": "A maratona abaixo de 2 horas: de uma lenda grega a 1:59:30",
+   "segundos": 208
+  }
+ ]
+}

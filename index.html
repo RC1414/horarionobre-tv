@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Horário Nobre TV, ao vivo 24 horas</title>
+<meta name="description" content="Horário Nobre ao vivo, 24 horas: documentários, almanaque e curiosidades.">
+<meta property="og:title" content="Horário Nobre TV, ao vivo 24 horas">
+<meta property="og:description" content="Documentários, almanaque e curiosidades, a qualquer hora do dia.">
+<meta name="theme-color" content="#0D1130">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#0D1130;--panel:#151A45;--line:#262C5C;--text:#F4F1E8;--soft:#C9CCE6;--mute:#A9AED6;--gold:#F2B632;--live:#D4232B;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--text)}a:hover{color:#FFD466}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+h1,h2{font-family:"Archivo",sans-serif;font-stretch:112%;font-weight:800;margin:0;text-wrap:balance}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:18px 24px;border-bottom:1px solid var(--line)}
+.brand{font-family:"Archivo",sans-serif;font-stretch:125%;font-weight:900;font-size:24px;letter-spacing:.02em;text-transform:uppercase;text-decoration:none}
+.brand b{color:var(--gold);font-weight:900}.brand small{font:400 13px "IBM Plex Sans",sans-serif;color:var(--mute);letter-spacing:.08em;margin-left:8px}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-size:15px}
+nav a{text-decoration:none;padding:12px 0}
+.btn{display:inline-block;text-decoration:none;padding:11px 18px;border-radius:6px;font-weight:500;border:1px solid #5A62A8}
+.btn.gold,nav a.gold{background:var(--gold);color:var(--bg);font-weight:600;border:0;padding:11px 18px;border-radius:6px}
+.btn.gold:hover,nav a.gold:hover{color:var(--bg);background:#FFD466}
+main{max-width:1280px;margin:0 auto;padding:28px 24px 56px;display:flex;flex-direction:column;gap:40px}
+.live{display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start}
+.stage{flex:999 1 560px;min-width:0;display:flex;flex-direction:column;gap:16px}
+.player{position:relative;aspect-ratio:16/9;background:#05071A;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.info{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:16px 24px}
+.info>div:first-child{flex:1 1 380px;min-width:0}
+.badge{display:inline-flex;align-items:center;gap:8px;background:var(--live);color:#fff;font-size:13px;font-weight:600;letter-spacing:.08em;padding:5px 10px;border-radius:4px;margin-bottom:10px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#fff;animation:p 1.6s ease-in-out infinite}
+@keyframes p{50%{opacity:.35}}
+h1{font-size:30px;line-height:1.15}
+.info p{margin:8px 0 0;color:var(--soft);max-width:60ch}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+aside{flex:1 1 300px;min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+aside h2{font-size:18px;text-transform:uppercase;letter-spacing:.04em}
+#glist{max-height:520px;overflow-y:auto;padding-right:6px}
+li.now{background:#1E2560;margin:0 -10px;padding:12px 10px;border-radius:6px}
+li.now .dur{color:var(--gold);font-weight:600}
+aside p{margin:4px 0 14px;font-size:14px;color:var(--mute)}
+ol{list-style:none;margin:0;padding:0}
+li{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.gi{min-width:0}.tipo{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.tit{display:block;font-weight:500}.dur,.cm{font-variant-numeric:tabular-nums;color:var(--mute);font-size:14px}
+#canal{display:flex;flex-direction:column;gap:16px}#canal h2{font-size:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px}
+.card{text-decoration:none;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;gap:10px;min-height:120px}
+.card:hover{border-color:var(--gold);color:var(--text)}
+.ct{font-family:"Archivo",sans-serif;font-weight:700;font-size:18px;line-height:1.2}.cm{margin-top:auto}
+footer{border-top:1px solid var(--line);padding:22px 24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;font-size:14px;color:var(--mute)}
+footer a{color:var(--soft)}
+@media (max-width:600px){h1{font-size:24px}main{padding:20px 16px 40px}header{padding:14px 16px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="/">Horário <b>Nobre</b><small>TV</small></a>
+<nav>
+<a href="#ao-vivo">Ao vivo</a><a href="#grade">Grade</a><a href="#canal">Vídeos</a>
+<a class="gold" href="https://www.youtube.com/@horarionobre?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se</a>
+</nav>
+</header>
+<main>
+<section class="live" id="ao-vivo">
+<div class="stage">
+<div class="player"><iframe src="https://www.youtube.com/embed/live_stream?channel=UCOYQTRbjagdRvVay90UfeVw&autoplay=1&mute=1&playsinline=1" title="Horário Nobre ao vivo" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+<div class="info">
+<div><span class="badge"><i></i>AO VIVO</span>
+<h1>Horário Nobre ao vivo, 24 horas</h1>
+<p>Documentários, almanaque e curiosidades, um atrás do outro, a qualquer hora do dia.</p></div>
+<div class="acts">
+<a class="btn" href="https://www.youtube.com/channel/UCOYQTRbjagdRvVay90UfeVw/live" target="_blank" rel="noopener">Abrir no YouTube</a>
+<a class="btn gold" href="https://www.youtube.com/@horarionobre?sub_confirmation=1" target="_blank" rel="noopener">Inscrever-se no canal</a>
+</div>
+</div>
+</div>
+<aside id="grade"><h2>Na grade</h2><p id="gsum">Programação em repetição, 24 horas</p><ol id="glist"></ol></aside>
+</section>
+<section id="canal"><h2>Para ver quando quiser</h2><div class="grid" id="vlist"></div></section>
+</main>
+<footer><span>Horário Nobre · horarionobre.tv</span><a href="https://www.youtube.com/@horarionobre" target="_blank" rel="noopener">youtube.com/@horarionobre</a></footer>
+<script>
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const mmss=s=>Math.floor(s/60)+":"+String(Math.round(s%60)).padStart(2,"0");
+const get=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+get("grade.json").then(g=>{
+  const ps=g.programas,vin=g.vinheta_segundos||0,total=ps.reduce((a,p)=>a+p.segundos+vin,0);
+  const h=Math.floor(total/3600),m=Math.floor(total%3600/60);
+  document.getElementById("gsum").textContent=ps.length+" programas, "+h+"h"+String(m).padStart(2,"0")+" em repetição";
+  let now=-1;
+  const t0=g.inicio?Date.parse(g.inicio):NaN;
+  if(!isNaN(t0)&&Date.now()>=t0){let pos=((Date.now()-t0)/1000)%total;for(let i=0;i<ps.length;i++){pos-=ps[i].segundos+vin;if(pos<0){now=i;break}}}
+  document.getElementById("glist").innerHTML=ps.map((p,i)=>'<li'+(i===now?' class="now"':'')+'><span class="gi"><span class="tipo">'+esc(p.tipo)+'</span><span class="tit">'+esc(p.titulo.split(": ")[0])+'</span></span><span class="dur">'+(i===now?"no ar":mmss(p.segundos))+'</span></li>').join("");
+  const el=document.querySelector("#glist .now");if(el)el.parentNode.scrollTop=el.offsetTop-el.parentNode.offsetTop;
+}).catch(()=>{document.getElementById("gsum").textContent="Grade indisponível no momento."});
+get("videos.json").then(v=>{
+  const fmt=d=>d?d.split("-").reverse().join("/"):"YouTube";
+  document.getElementById("vlist").innerHTML=v.videos.map(x=>'<a class="card" href="https://youtu.be/'+encodeURIComponent(x.id)+'" target="_blank" rel="noopener"><span class="ct">'+esc(x.titulo.split(": ")[0])+'</span><span class="cm">'+esc(fmt(x.data))+'</span></a>').join("");
+}).catch(()=>{document.getElementById("vlist").innerHTML='<a class="card" href="https://www.youtube.com/@horarionobre" target="_blank" rel="noopener"><span class="ct">Ver os vídeos no canal</span><span class="cm">YouTube</span></a>'});
+</script>
+</body>
+</html>
