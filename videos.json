@@ -1,30 +1,45 @@
 {
- "atualizado": null,
+ "atualizado": "2026-12-04",
  "videos": [
+  {
+   "id": "Jdf5OYGPp44",
+   "titulo": "Do vinil ao streaming: como o Brasil mudou o jeito de ouvir música",
+   "data": "2026-12-02"
+  },
   {
    "id": "2gXmtBbxtqI",
    "titulo": "Entrevistamos a Taça Jules Rimet: roubada duas vezes, achada uma só",
-   "data": null
+   "data": "2026-12-02"
   },
   {
    "id": "NVw8ARGUYWU",
    "titulo": "A maratona abaixo de 2 horas: de uma lenda grega a 1:59:30",
-   "data": null
+   "data": "2026-12-02"
   },
   {
    "id": "Cv0D8pifmrs",
    "titulo": "As Olimpíadas em 10 números, do menor ao maior",
-   "data": null
+   "data": "2026-12-02"
   },
   {
    "id": "qmdBAhgSny4",
    "titulo": "O pit stop de 1,80 segundo: como 20 pessoas trocam 4 rodas na Fórmula 1",
-   "data": null
+   "data": "2026-12-02"
   },
   {
    "id": "WteLFCf8qWg",
    "titulo": "Interlagos em 8 números: a história da pista mais dramática da Fórmula 1",
-   "data": null
+   "data": "2026-12-02"
+  },
+  {
+   "id": "ogoKNS9eweQ",
+   "titulo": "Do armazém ao delivery: a história das compras no Brasil, contada ao contrário",
+   "data": "2026-12-01"
+  },
+  {
+   "id": "uZZg5O_olN4",
+   "titulo": "Do bonde ao metrô: 115 anos de transporte no Brasil em 8 paradas",
+   "data": "2026-12-01"
   }
  ]
 }
