@@ -1,6 +1,26 @@
 {
- "atualizado": "2026-12-04",
+ "atualizado": "2026-12-05",
  "videos": [
+  {
+   "id": "4b00EW_zaIU",
+   "titulo": "A noite que você não conhece",
+   "data": "2026-12-05"
+  },
+  {
+   "id": "DEYeekaRaEA",
+   "titulo": "A pedra",
+   "data": "2026-12-05"
+  },
+  {
+   "id": "PqOiq4WmZU8",
+   "titulo": "A última vez",
+   "data": "2026-12-05"
+  },
+  {
+   "id": "EgUAcsimdWQ",
+   "titulo": "A luz amarela",
+   "data": "2026-12-05"
+  },
   {
    "id": "Jdf5OYGPp44",
    "titulo": "Do vinil ao streaming: como o Brasil mudou o jeito de ouvir música",
@@ -20,26 +40,6 @@
    "id": "Cv0D8pifmrs",
    "titulo": "As Olimpíadas em 10 números, do menor ao maior",
    "data": "2026-12-02"
-  },
-  {
-   "id": "qmdBAhgSny4",
-   "titulo": "O pit stop de 1,80 segundo: como 20 pessoas trocam 4 rodas na Fórmula 1",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "WteLFCf8qWg",
-   "titulo": "Interlagos em 8 números: a história da pista mais dramática da Fórmula 1",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "ogoKNS9eweQ",
-   "titulo": "Do armazém ao delivery: a história das compras no Brasil, contada ao contrário",
-   "data": "2026-12-01"
-  },
-  {
-   "id": "uZZg5O_olN4",
-   "titulo": "Do bonde ao metrô: 115 anos de transporte no Brasil em 8 paradas",
-   "data": "2026-12-01"
   }
  ]
 }
