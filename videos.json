@@ -1,6 +1,11 @@
 {
- "atualizado": "2026-12-05",
+ "atualizado": "2026-12-06",
  "videos": [
+  {
+   "id": "IIU0Ukrsmkk",
+   "titulo": "O nome que você não fala",
+   "data": "2026-12-06"
+  },
   {
    "id": "4b00EW_zaIU",
    "titulo": "A noite que você não conhece",
@@ -34,11 +39,6 @@
   {
    "id": "NVw8ARGUYWU",
    "titulo": "A maratona abaixo de 2 horas: de uma lenda grega a 1:59:30",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "Cv0D8pifmrs",
-   "titulo": "As Olimpíadas em 10 números, do menor ao maior",
    "data": "2026-12-02"
   }
  ]
