@@ -1,6 +1,21 @@
 {
- "atualizado": "2026-12-06",
+ "atualizado": "2026-12-08",
  "videos": [
+  {
+   "id": "KJfFd-I01gs",
+   "titulo": "A telefonista",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "kA9GsV2qfko",
+   "titulo": "O que você ia dizer",
+   "data": "2026-12-08"
+  },
+  {
+   "id": "1KlH36_OaXM",
+   "titulo": "A bola da Copa: de 1930 a 2026, do couro costurado ao chip",
+   "data": "2026-12-08"
+  },
   {
    "id": "IIU0Ukrsmkk",
    "titulo": "O nome que você não fala",
@@ -25,21 +40,6 @@
    "id": "EgUAcsimdWQ",
    "titulo": "A luz amarela",
    "data": "2026-12-05"
-  },
-  {
-   "id": "Jdf5OYGPp44",
-   "titulo": "Do vinil ao streaming: como o Brasil mudou o jeito de ouvir música",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "2gXmtBbxtqI",
-   "titulo": "Entrevistamos a Taça Jules Rimet: roubada duas vezes, achada uma só",
-   "data": "2026-12-02"
-  },
-  {
-   "id": "NVw8ARGUYWU",
-   "titulo": "A maratona abaixo de 2 horas: de uma lenda grega a 1:59:30",
-   "data": "2026-12-02"
   }
  ]
 }
